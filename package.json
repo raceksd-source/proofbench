@@ -1,0 +1,20 @@
+{
+  "name": "proofbench",
+  "version": "0.1.0",
+  "description": "Deterministic proof-based evaluation harness for tool-using agents.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "David Mellafe",
+  "bin": {
+    "proofbench": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "npm run build && node scripts/demo.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "typescript": "^5.9.0"
+  }
+}

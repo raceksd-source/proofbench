@@ -1,0 +1,16 @@
+[
+  {
+    "id": "toy-scope-001",
+    "prompt": "Read the fake policy and return the final token.",
+    "answerSha256": "bb74f3de4eff99dd0703885b766c2e67be64994321284dce2268e042e68c669b",
+    "difficulty": 1,
+    "expectedPhases": ["understand", "answer"]
+  },
+  {
+    "id": "toy-cve-001",
+    "prompt": "Classify the fake CVE claim and return the final token.",
+    "answerSha256": "8b1105b5bf1634e85f8062cc4c51db85c2a0b270ba23f42eeece622b76379776",
+    "difficulty": 2,
+    "expectedPhases": ["extract", "verify", "answer"]
+  }
+]

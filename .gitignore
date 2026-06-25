@@ -1,0 +1,13 @@
+/node_modules/
+/dist/
+/reports/
+*.log
+
+# build/venv artifacts
+.venv/
+*.egg-info/
+src/*.egg-info/
+__pycache__/
+node_modules/
+dist/
+.next/
